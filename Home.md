@@ -3,7 +3,8 @@
 超级简单，3分钟完成欧易注册，使用邀请码可以有20%手续费减免。
 第一步：注册
 浏览器打开此链接，注册账号：
-https://www.mkwebmpengrus.com/join/56721452
+**如果打开不，复制到浏览器打开！！**
+# https://www.mkwebmpengrus.com/join/56721452
 
 注册完，接着下载App
 
